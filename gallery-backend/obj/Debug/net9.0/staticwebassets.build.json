@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "7KVk83UxB9+g+XLPydk1CjN8RhD707pqCVYehVipadc=",
+  "Hash": "szkjPEvOc0Ok5Y9R9rlx2G+LU03JqYQ2JSAnahx3/TM=",
   "Source": "WebApplication1",
   "BasePath": "_content/WebApplication1",
   "Mode": "Default",
@@ -10,38 +10,17 @@
     {
       "Name": "WebApplication1\\wwwroot",
       "Source": "WebApplication1",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\0084a83a-7b30-4183-93e1-173b4fac9835.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
-      "BasePath": "_content/WebApplication1",
-      "RelativePath": "images/0084a83a-7b30-4183-93e1-173b4fac9835#[.{fingerprint}]?.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "Fingerprint": "d9fo2lnp8k",
-      "Integrity": "QcmKdlHXhdoUmchOToBwuUywUtNOxUZfOUoQzoZeQl0=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\0084a83a-7b30-4183-93e1-173b4fac9835.jpg"
-    },
-    {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
-      "SourceId": "WebApplication1",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/28ea6514-76ca-4591-a59f-1d251d4be074#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -59,10 +38,10 @@
       "OriginalItemSpec": "wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg"
     },
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/349d3ffc-b172-47a1-b1d8-1f39600b06cf#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -80,10 +59,10 @@
       "OriginalItemSpec": "wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg"
     },
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/5de0deb6-ce79-440f-abba-523e51d3f407#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -101,10 +80,10 @@
       "OriginalItemSpec": "wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg"
     },
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/64b1ad6a-6aa2-404e-a05c-419851a6583b#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -122,10 +101,10 @@
       "OriginalItemSpec": "wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg"
     },
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/6eab9125-12e4-4b85-b195-3478b382e71f#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -143,10 +122,10 @@
       "OriginalItemSpec": "wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg"
     },
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/db97b2c7-9104-41ff-b095-da46ebcea228#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -164,10 +143,10 @@
       "OriginalItemSpec": "wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg"
     },
     {
-      "Identity": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
       "SourceId": "WebApplication1",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
       "BasePath": "_content/WebApplication1",
       "RelativePath": "images/f81aef52-ec2a-4b9d-821b-9d60d5a8e296#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -183,94 +162,33 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.jpg",
+      "SourceId": "WebApplication1",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\",
+      "BasePath": "_content/WebApplication1",
+      "RelativePath": "images/fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ugl5xmptwn",
+      "Integrity": "7qR9X4fBeJhH5QDvfU8ZSrYVvEu1IzG0cjs2tbsyycU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.jpg"
     }
   ],
   "Endpoints": [
     {
-      "Route": "images/0084a83a-7b30-4183-93e1-173b4fac9835.d9fo2lnp8k.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\0084a83a-7b30-4183-93e1-173b4fac9835.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "607766"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"QcmKdlHXhdoUmchOToBwuUywUtNOxUZfOUoQzoZeQl0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 16 Sep 2025 18:09:52 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "d9fo2lnp8k"
-        },
-        {
-          "Name": "label",
-          "Value": "images/0084a83a-7b30-4183-93e1-173b4fac9835.jpg"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-QcmKdlHXhdoUmchOToBwuUywUtNOxUZfOUoQzoZeQl0="
-        }
-      ]
-    },
-    {
-      "Route": "images/0084a83a-7b30-4183-93e1-173b4fac9835.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\0084a83a-7b30-4183-93e1-173b4fac9835.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "607766"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"QcmKdlHXhdoUmchOToBwuUywUtNOxUZfOUoQzoZeQl0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 16 Sep 2025 18:09:52 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-QcmKdlHXhdoUmchOToBwuUywUtNOxUZfOUoQzoZeQl0="
-        }
-      ]
-    },
-    {
       "Route": "images/28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -307,7 +225,7 @@
     },
     {
       "Route": "images/28ea6514-76ca-4591-a59f-1d251d4be074.ugl5xmptwn.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -352,7 +270,7 @@
     },
     {
       "Route": "images/349d3ffc-b172-47a1-b1d8-1f39600b06cf.0tu24t7s1p.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -397,7 +315,7 @@
     },
     {
       "Route": "images/349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -434,7 +352,7 @@
     },
     {
       "Route": "images/5de0deb6-ce79-440f-abba-523e51d3f407.d9fo2lnp8k.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -479,7 +397,7 @@
     },
     {
       "Route": "images/5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -516,7 +434,7 @@
     },
     {
       "Route": "images/64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -553,7 +471,7 @@
     },
     {
       "Route": "images/64b1ad6a-6aa2-404e-a05c-419851a6583b.ugl5xmptwn.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -598,7 +516,7 @@
     },
     {
       "Route": "images/6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -635,7 +553,7 @@
     },
     {
       "Route": "images/6eab9125-12e4-4b85-b195-3478b382e71f.ugl5xmptwn.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -680,7 +598,7 @@
     },
     {
       "Route": "images/db97b2c7-9104-41ff-b095-da46ebcea228.d9fo2lnp8k.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -725,7 +643,7 @@
     },
     {
       "Route": "images/db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -762,7 +680,7 @@
     },
     {
       "Route": "images/f81aef52-ec2a-4b9d-821b-9d60d5a8e296.0tu24t7s1p.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -807,7 +725,7 @@
     },
     {
       "Route": "images/f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
-      "AssetFile": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -839,6 +757,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-dJCa1LHuNEw9dT0HN9oTI/l4XGiWMKPPsqaV44L2JDM="
+        }
+      ]
+    },
+    {
+      "Route": "images/fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "82695"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7qR9X4fBeJhH5QDvfU8ZSrYVvEu1IzG0cjs2tbsyycU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 03:16:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7qR9X4fBeJhH5QDvfU8ZSrYVvEu1IzG0cjs2tbsyycU="
+        }
+      ]
+    },
+    {
+      "Route": "images/fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.ugl5xmptwn.jpg",
+      "AssetFile": "C:\\Users\\HP\\Desktop\\task\\gallery-backend\\wwwroot\\images\\fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "82695"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7qR9X4fBeJhH5QDvfU8ZSrYVvEu1IzG0cjs2tbsyycU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 03:16:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ugl5xmptwn"
+        },
+        {
+          "Name": "label",
+          "Value": "images/fe4b3cd2-cc91-41dc-a2ec-1f7c3ca484c0.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7qR9X4fBeJhH5QDvfU8ZSrYVvEu1IzG0cjs2tbsyycU="
         }
       ]
     }
