@@ -1,0 +1,172 @@
+/* Full-screen container */
+.admin-container {
+  min-height: 100vh; 
+  width: 100vw;      
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 30px 15px; 
+  background: linear-gradient(135deg, #f9fafb, #e4e7eb);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Title */
+.admin-title {
+  font-size: 28px; 
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1f2937;
+  text-align: center;
+  width: 100%;
+}
+
+/* Upload section */
+.upload-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+  width: 100%;
+  max-width: 700px; 
+}
+
+.upload-input {
+  padding: 8px; 
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  flex: 1;
+  min-width: 150px; 
+}
+
+.upload-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.upload-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 12px; 
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Table wrapper for responsiveness and smaller size */
+.table-wrapper {
+  flex: 1;
+  width: 100%;
+  max-width: 800px; 
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+/* Table */
+.images-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px; 
+}
+
+.images-table th {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  text-align: left;
+  padding: 8px; 
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.images-table td {
+  background: white;
+  padding: 8px; 
+  border: 1px solid #e5e7eb;
+}
+
+.images-table tr {
+  transition: transform 0.2s ease;
+}
+
+.images-table tr:hover {
+  transform: scale(1.005); 
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #ef4444;
+  color: white;
+  padding: 6px 10px; 
+  border: none;
+  border-radius: 5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* No images message */
+.no-images {
+  text-align: center;
+  padding: 20px; 
+  color: #6b7280;
+  font-style: italic;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  margin-top: 15px;
+}
+
+/* 📱 Responsive tweaks */
+@media (max-width: 1024px) {
+  .admin-title {
+    font-size: 24px;
+  }
+  .upload-section {
+    max-width: 600px;
+  }
+  .table-wrapper {
+    max-width: 95%;
+    padding: 12px;
+  }
+  .images-table {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+  .upload-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .upload-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .images-table {
+    min-width: 100%;
+  }
+}

@@ -1,0 +1,111 @@
+/* Full-screen container */
+.landing-container {
+  min-height: 100vh; 
+  width: 100vw;     
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f9fafb, #e4e7eb);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Title */
+.landing-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+  width: 100%;
+}
+
+/* Carousel container: fills available space, centers content */
+.carousel-root {
+  width: 100%;
+  max-width: 900px;  
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Each slide */
+.carousel .slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  height: auto !important; 
+}
+
+/* Slide image: responsive square card */
+.carousel .slide img {
+  width: min(90vmin, 600px);   
+  height: min(90vmin, 600px);
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.carousel .slide img:hover {
+  transform: scale(1.03); 
+}
+
+/* Dots (indicators) */
+.carousel .control-dots {
+  bottom: 15px;
+}
+.carousel .control-dots .dot {
+  background: #aaa;
+  width: 12px;
+  height: 12px;
+  margin: 0 6px;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+}
+.carousel .control-dots .dot.selected {
+  background: #007bff;
+}
+
+/* Arrows */
+.carousel .control-arrow {
+  opacity: 0.8;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  padding: 10px;
+  transition: opacity 0.3s, transform 0.2s;
+}
+.carousel .control-arrow:hover {
+  opacity: 1;
+  transform: scale(1.1); 
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .landing-title {
+    font-size: 24px;
+  }
+  .carousel-root {
+    max-width: 95%;
+  }
+  .carousel .slide img {
+    width: min(80vmin, 400px);
+    height: min(80vmin, 400px);
+  }
+}
+
+@media (max-width: 480px) {
+  .landing-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+  .carousel .slide img {
+    width: min(70vmin, 300px);
+    height: min(70vmin, 300px);
+  }
+}
