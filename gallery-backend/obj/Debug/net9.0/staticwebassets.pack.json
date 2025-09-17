@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\0084a83a-7b30-4183-93e1-173b4fac9835.jpg",
+      "PackagePath": "staticwebassets\\images\\0084a83a-7b30-4183-93e1-173b4fac9835.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg",
+      "PackagePath": "staticwebassets\\images\\28ea6514-76ca-4591-a59f-1d251d4be074.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg",
+      "PackagePath": "staticwebassets\\images\\349d3ffc-b172-47a1-b1d8-1f39600b06cf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg",
+      "PackagePath": "staticwebassets\\images\\5de0deb6-ce79-440f-abba-523e51d3f407.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg",
+      "PackagePath": "staticwebassets\\images\\64b1ad6a-6aa2-404e-a05c-419851a6583b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg",
+      "PackagePath": "staticwebassets\\images\\6eab9125-12e4-4b85-b195-3478b382e71f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg",
+      "PackagePath": "staticwebassets\\images\\db97b2c7-9104-41ff-b095-da46ebcea228.jpg"
+    },
+    {
+      "Id": "C:\\Users\\HP\\Desktop\\fullstack task\\gallery-backend\\WebApplication1\\wwwroot\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg",
+      "PackagePath": "staticwebassets\\images\\f81aef52-ec2a-4b9d-821b-9d60d5a8e296.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.WebApplication1.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.WebApplication1.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.WebApplication1.props",
+      "PackagePath": "build\\WebApplication1.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.WebApplication1.props",
+      "PackagePath": "buildMultiTargeting\\WebApplication1.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.WebApplication1.props",
+      "PackagePath": "buildTransitive\\WebApplication1.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
